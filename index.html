@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Busca de Artistas - TheAudioDB</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Busca de Artistas</h1>
+        <p>
+          Digite o nome de uma banda ou artista e busque informações na API TheAudioDB.
+        </p>
+      </header>
+
+      <nav class="tabs">
+        <button id="tab-search" class="active">Busca</button>
+        <button id="tab-favorites">Favoritos</button>
+      </nav>
+
+      <main>
+        <div id="view-search">
+          <form id="search-form">
+            <input
+              id="artist-input"
+              type="text"
+              placeholder="Ex: coldplay"
+              autocomplete="off"
+            />
+            <button type="submit">Buscar</button>
+          </form>
+          <p id="status" class="status"></p>
+          <section id="results" class="results"></section>
+        </div>
+
+        <div id="view-favorites" style="display: none;">
+          <h2>Meus Favoritos</h2>
+          <section id="favorites-list" class="results"></section>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
